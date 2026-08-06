@@ -1,4 +1,4 @@
-#if PY_MAJOR_VERSION == 2 && defined(USE_TOOLBOX_OBJECT_GLUE)
+#if PY_MAJOR_VERSION == 2 && defined(USE_TOOLBOX_OBJECT_GLUE) && APPLE_SUPPORTS_QUICKTIME
 
 #ifdef __LP64__ 
 
@@ -194,7 +194,7 @@ error:
 static int setup_nswindows(PyObject* m __attribute__((__unused__)))
 {
 
-#if PY_MAJOR_VERSION == 2 && defined(USE_TOOLBOX_OBJECT_GLUE)
+#if PY_MAJOR_VERSION == 2 && defined(USE_TOOLBOX_OBJECT_GLUE) && APPLE_SUPPORTS_QUICKTIME
 	Class classNSWindow = objc_lookUpClass("NSWindow");
 	if (classNSWindow == NULL) {
 		return 0;

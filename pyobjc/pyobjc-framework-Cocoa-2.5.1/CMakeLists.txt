@@ -7,7 +7,7 @@ install_pyobjc_framework_egg_info(Cocoa)
 #
 
 install_pyobjc_sources(pyobjc_cocoa_sources
-	DESTINATION libexec/darling/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/Cocoa
+	DESTINATION libexec/osxie/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/Cocoa
 	SOURCES
 		Lib/Cocoa/__init__.py
 )
@@ -17,7 +17,7 @@ install_pyobjc_sources(pyobjc_cocoa_sources
 #
 
 install_pyobjc_sources(pyobjc_cocoa_tools_sources
-	DESTINATION libexec/darling/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/PyObjCTools
+	DESTINATION libexec/osxie/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/PyObjCTools
 	SOURCES
 		#Lib/PyObjCTools/__init__.py # pyobjc_core already installs an identical file in the same location
 		Lib/PyObjCTools/AppCategories.py
@@ -35,7 +35,7 @@ build_pybundle(pyobjc_cf_inlines
 	OUTPUT_NAME "_inlines"
 	PYTHON_VERSION "2.7"
 	FAT
-	DESTINATION "libexec/darling/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/CoreFoundation"
+	DESTINATION "libexec/osxie/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/CoreFoundation"
 	SOURCES
 		Modules/_CoreFoundation_inlines.m
 	DEPENDS
@@ -46,7 +46,7 @@ build_pybundle(pyobjc_cf
 	OUTPUT_NAME "_CoreFoundation"
 	PYTHON_VERSION "2.7"
 	FAT
-	DESTINATION "libexec/darling/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/CoreFoundation"
+	DESTINATION "libexec/osxie/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/CoreFoundation"
 	SOURCES
 		Modules/_CoreFoundation.m
 	DEPENDS
@@ -54,7 +54,7 @@ build_pybundle(pyobjc_cf
 )
 
 install_pyobjc_sources(pyobjc_cf_sources
-	DESTINATION libexec/darling/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/CoreFoundation
+	DESTINATION libexec/osxie/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/CoreFoundation
 	SOURCES
 		Lib/CoreFoundation/__init__.py
 		Lib/CoreFoundation/_metadata.py
@@ -69,7 +69,7 @@ build_pybundle(pyobjc_foundation_inlines
 	OUTPUT_NAME "_inlines"
 	PYTHON_VERSION "2.7"
 	FAT
-	DESTINATION "libexec/darling/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/Foundation"
+	DESTINATION "libexec/osxie/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/Foundation"
 	SOURCES
 		Modules/_Foundation_inlines.m
 	DEPENDS
@@ -80,7 +80,7 @@ build_pybundle(pyobjc_foundation
 	OUTPUT_NAME "_Foundation"
 	PYTHON_VERSION "2.7"
 	FAT
-	DESTINATION "libexec/darling/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/Foundation"
+	DESTINATION "libexec/osxie/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/Foundation"
 	SOURCES
 		Modules/_Foundation.m
 	DEPENDS
@@ -88,7 +88,7 @@ build_pybundle(pyobjc_foundation
 )
 
 install_pyobjc_sources(pyobjc_foundation_sources
-	DESTINATION libexec/darling/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/Foundation
+	DESTINATION libexec/osxie/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/Foundation
 	SOURCES
 		Lib/Foundation/__init__.py
 		Lib/Foundation/_context.py
@@ -106,7 +106,7 @@ build_pybundle(pyobjc_appkit_inlines
 	OUTPUT_NAME "_inlines"
 	PYTHON_VERSION "2.7"
 	FAT
-	DESTINATION "libexec/darling/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/AppKit"
+	DESTINATION "libexec/osxie/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/AppKit"
 	SOURCES
 		Modules/_AppKit_inlines.m
 	DEPENDS
@@ -117,7 +117,7 @@ build_pybundle(pyobjc_appkit
 	OUTPUT_NAME "_AppKit"
 	PYTHON_VERSION "2.7"
 	FAT
-	DESTINATION "libexec/darling/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/AppKit"
+	DESTINATION "libexec/osxie/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/AppKit"
 	SOURCES
 		Modules/_AppKit.m
 	DEPENDS
@@ -125,7 +125,7 @@ build_pybundle(pyobjc_appkit
 )
 
 install_pyobjc_sources(pyobjc_appkit_sources
-	DESTINATION libexec/darling/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/AppKit
+	DESTINATION libexec/osxie/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/AppKit
 	SOURCES
 		Lib/AppKit/__init__.py
 		Lib/AppKit/_metadata.py

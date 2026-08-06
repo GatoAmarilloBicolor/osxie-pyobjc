@@ -12,7 +12,7 @@ build_pybundle(pyobjc_core
 	OUTPUT_NAME "_objc"
 	PYTHON_VERSION "2.7"
 	FAT
-	DESTINATION "libexec/darling/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/objc"
+	DESTINATION "libexec/osxie/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/objc"
 	SOURCES
 		Modules/objc/alloc_hack.m
 		Modules/objc/block_support.m
@@ -75,7 +75,7 @@ build_pybundle(pyobjc_core
 )
 
 install_pyobjc_sources(pyobjc_core_sources
-	DESTINATION libexec/darling/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/objc
+	DESTINATION libexec/osxie/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/objc
 	SOURCES
 		Lib/objc/__init__.py
 		Lib/objc/_bridges.py
@@ -98,7 +98,7 @@ install_pyobjc_sources(pyobjc_core_sources
 )
 
 install_pyobjc_sources(pyobjc_core_tools_sources
-	DESTINATION libexec/darling/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/PyObjCTools
+	DESTINATION libexec/osxie/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/PyObjCTools
 	SOURCES
 		Lib/PyObjCTools/__init__.py
 		Lib/PyObjCTools/KeyValueCoding.py
@@ -107,4 +107,4 @@ install_pyobjc_sources(pyobjc_core_tools_sources
 		Lib/PyObjCTools/TestSupport.py
 )
 
-install(DIRECTORY Lib/pyobjc_core.egg-info/ DESTINATION libexec/darling/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/pyobjc_core-2.5.1-py2.7.egg-info)
+install(DIRECTORY Lib/pyobjc_core.egg-info/ DESTINATION libexec/osxie/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/pyobjc_core-2.5.1-py2.7.egg-info)

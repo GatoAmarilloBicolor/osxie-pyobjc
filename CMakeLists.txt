@@ -33,7 +33,7 @@ endfunction()
 function(install_pyobjc_framework_egg_info framework_name)
 	install(
 		DIRECTORY "Lib/pyobjc_framework_${framework_name}.egg-info/"
-		DESTINATION "libexec/darling/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/pyobjc_framework_${framework_name}-2.5.1-py2.7.egg-info"
+		DESTINATION "libexec/osxie/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/pyobjc_framework_${framework_name}-2.5.1-py2.7.egg-info"
 	)
 endfunction()
 
@@ -53,7 +53,7 @@ function(install_pyobjc_wrapper framework_name)
 	list(APPEND PYOBJC_WRAPPER_SOURCES "${PYOBJC_WRAPPER_EXTRA_SOURCES}")
 
 	install_pyobjc_sources("pyobjc_${framework_name}_sources"
-		DESTINATION libexec/darling/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/${framework_name}
+		DESTINATION libexec/osxie/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/${framework_name}
 		SOURCES
 			"${PYOBJC_WRAPPER_SOURCES}"
 	)
@@ -63,7 +63,7 @@ function(install_pyobjc_wrapper framework_name)
 			OUTPUT_NAME "${PYOBJC_WRAPPER_EXTRA_MODULE_NAME}"
 			PYTHON_VERSION "2.7"
 			FAT
-			DESTINATION "libexec/darling/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/${PYOBJC_WRAPPER_PREFIX}${framework_name}"
+			DESTINATION "libexec/osxie/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/${PYOBJC_WRAPPER_PREFIX}${framework_name}"
 			SOURCES
 				"Modules/${PYOBJC_WRAPPER_EXTRA_MODULE_NAME}.m"
 			DEPENDS
@@ -112,10 +112,10 @@ add_subdirectory(pyobjc/pyobjc-framework-SyncServices-2.5.1)
 add_subdirectory(pyobjc/pyobjc-framework-SystemConfiguration-2.5.1)
 add_subdirectory(pyobjc/pyobjc-framework-WebKit-2.5.1)
 
-install(FILES gen/PyObjC.pth DESTINATION libexec/darling/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python)
+install(FILES gen/PyObjC.pth DESTINATION libexec/osxie/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python)
 install(
 	FILES
 		gen/pyobjc_framework_Cocoa-2.5.1-py2.7-nspkg.pth
 		gen/pyobjc_framework_ExceptionHandling-2.5.1-py2.7-nspkg.pth
-	DESTINATION libexec/darling/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC
+	DESTINATION libexec/osxie/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC
 )

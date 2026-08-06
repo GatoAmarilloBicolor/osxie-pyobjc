@@ -63,7 +63,7 @@ build_pybundle("pyobjc_CoreGraphics_inlines"
 	OUTPUT_NAME "_inlines"
 	PYTHON_VERSION "2.7"
 	FAT
-	DESTINATION "libexec/darling/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/Quartz/CoreGraphics"
+	DESTINATION "libexec/osxie/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/Quartz/CoreGraphics"
 	SOURCES
 		"Modules/_CoreGraphics_inlines.m"
 )
@@ -72,7 +72,7 @@ build_pybundle("pyobjc_CoreGraphics_callbacks"
 	OUTPUT_NAME "_callbacks"
 	PYTHON_VERSION "2.7"
 	FAT
-	DESTINATION "libexec/darling/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/Quartz/CoreGraphics"
+	DESTINATION "libexec/osxie/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/Quartz/CoreGraphics"
 	SOURCES
 		"Modules/_callbacks.m"
 )
@@ -81,7 +81,7 @@ build_pybundle("pyobjc_CoreGraphics_doubleindirect"
 	OUTPUT_NAME "_doubleindirect"
 	PYTHON_VERSION "2.7"
 	FAT
-	DESTINATION "libexec/darling/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/Quartz/CoreGraphics"
+	DESTINATION "libexec/osxie/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/Quartz/CoreGraphics"
 	SOURCES
 		"Modules/_doubleindirect.m"
 )
@@ -90,7 +90,7 @@ build_pybundle("pyobjc_CoreGraphics_sortandmap"
 	OUTPUT_NAME "_sortandmap"
 	PYTHON_VERSION "2.7"
 	FAT
-	DESTINATION "libexec/darling/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/Quartz/CoreGraphics"
+	DESTINATION "libexec/osxie/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC/Quartz/CoreGraphics"
 	SOURCES
 		"Modules/_sortandmap.m"
 )

@@ -4,6 +4,18 @@
 
 #import <AppKit/AppKit.h>
 
+/* QuickDraw/QuickTime is not available on modern SDKs (macOS 10.12+).
+ * Mirror pymactoolbox.h so the Carbon glue below compiles out cleanly.
+ */
+#ifndef APPLE_SUPPORTS_QUICKTIME
+#if __has_include(<Availability.h>) && !defined(DARLING)
+#include <Availability.h>
+#define APPLE_SUPPORTS_QUICKTIME (__MAC_OS_X_VERSION_MAX_ALLOWED < 101200) && !__LP64__
+#else
+#define APPLE_SUPPORTS_QUICKTIME !__LP64__
+#endif
+#endif
+
 /* We include the source code here instead of 
  * using the linker due to limitations in pyobjc-api.h
  */
